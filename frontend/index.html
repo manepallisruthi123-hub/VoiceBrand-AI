@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VoiceBrand AI dashboard - create personalized voice messages in seconds">
+  <title>VoxBrand AI - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <header class="header">
+      <div class="header-left">
+        <h1>🎙️ VoiceBrand AI Dashboard</h1>
+        <p class="subtitle">Generate personalized voice messages in seconds.</p>
+      </div>
+      <div class="header-right">
+        <span id="userEmail" class="user-email"></span>
+        <button class="btn-secondary" id="logoutBtn">🚪 Logout</button>
+      </div>
+    </header>
+
+    <main class="glass-card main-card">
+      <form id="voiceForm">
+        <div class="form-group">
+          <label class="label" for="customerName">Customer Name</label>
+          <input type="text" id="customerName" class="input-field" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label class="label" for="voiceSelect">Voice Selection</label>
+          <select id="voiceSelect" class="select-field">
+            <option value="matilda">Matilda - Professional Female</option>
+            <option value="clyde" selected>Clyde - Professional Male</option>
+            <option value="salli">Salli - Friendly Female</option>
+            <option value="joey">Joey - Casual Male</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="label" for="messageText">Message</label>
+          <textarea
+            id="messageText"
+            class="textarea-field"
+            placeholder="Enter your marketing message here..."
+            required
+          >Thank you for choosing our services! We're excited to help you grow your business with our premium solutions.</textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">
+          <span id="generateBtnText">Generate AI Voice</span>
+          <span id="generateSpinner" class="spinner" style="display: none;"></span>
+        </button>
+      </form>
+
+      <div id="statusMessage" class="status-msg" role="status" aria-live="polite"></div>
+
+      <div class="audio-player" id="audioPlayer" hidden>
+        <h2>Preview</h2>
+        <audio id="generatedAudio" controls></audio>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

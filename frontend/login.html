@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoiceBrand AI - Login</title>
+  <meta name="description" content="Login to VoiceBrand AI - your voice marketing assistant">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="glass-card login-card">
+      <div class="logo">🎙️ VoiceBrand AI</div>
+      <h2>Voice Marketing Assistant</h2>
+      <p class="subtitle">Create personalized voice messages for your customers.</p>
+
+      <div id="errorMsg" class="error-msg" role="alert" aria-live="assertive"></div>
+      
+      <form id="loginForm">
+        <div class="input-group">
+          <span class="input-icon">📧</span>
+          <input type="email" id="email" class="input-field" placeholder="Enter your email" required>
+        </div>
+        
+        <div class="input-group">
+          <span class="input-icon">🔒</span>
+          <input type="password" id="password" class="input-field" placeholder="Enter your password" required>
+          <span class="password-toggle" id="togglePassword">👁️</span>
+        </div>
+        
+        <button type="submit" class="btn-primary" id="loginBtn">
+          <span id="btnText">Sign In</span>
+          <span id="spinner" class="spinner" style="display: none;"></span>
+        </button>
+      </form>
+      
+      <div class="helper-text">
+        <p>Don't have an account? <a href="index.html">Try the demo</a></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
